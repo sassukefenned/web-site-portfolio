@@ -13,9 +13,9 @@
         <a href="#" class="logo">FÊNNED SANTOS LIMA</a>
 
         <nav>
-            <!-- O href="#inicio" leva para o topo -->
+           
             <a href="#inicio" class="active"> INICIO</a>
-            <!-- O href="#servicos" leva para a seção de serviços -->
+           
             <a href="#servicos">SERVIÇOS</a>
             <a href="#habilidades">HABILIDADES</a>
             <a href="#educacao">EDUCAÇÃO</a>
@@ -24,7 +24,7 @@
         </nav>
     </header>
 
-    <!-- Seção Início -->
+    
     <section class="home" id="inicio">
         <div class="home-img">
             <img src="main.jpeg" alt="Foto de Perfil">
@@ -50,7 +50,7 @@ facilidade de adaptação e disposição para enfrentar novos desafios nas
         </div>
     </section>
 
-    <!-- SEÇÃO SERVIÇOS -->
+    
     <section class="servicos" id="servicos">
         <h1>Meus Serviços</h1>
         <h3><p>Criação de sites institucionais, landing pages e sistemas web
@@ -69,14 +69,7 @@ visualizações que revelam insights valiosos para o seu negócio.</H3>
 <P>✅ Limpeza e tratamento de dados</P>
 <P>✅ Relatórios gerenciais personalizados</P>
 <P>✅ Automação de planilhas e processos</P>
-<H2>ANÁLISE DE DADOS</H2>
-<H3>Transformo dados brutos em informações estratégicas para
-tomada de decisão. Criação de dashboards, relatórios e
-visualizações que revelam insights valiosos para o seu negócio.</H3>
-<P>✅ Criação de Dashboards (Power BI, Excel)</P>
-<P>✅ Limpeza e tratamento de dados</P>
-<P>✅ Relatórios gerenciais personalizados</P>
-<P>✅ Automação de planilhas e processos</P>
+
 <H2> MARKETING DIGITAL</H2>
 <H3>Estratégias digitais que conectam sua marca ao público certo.
 Gestão de tráfego, conteúdo e métricas para maximizar resultados.</H3>
@@ -84,6 +77,7 @@ Gestão de tráfego, conteúdo e métricas para maximizar resultados.</H3>
 <P>✅ Otimização de conversão (CRO)</P>
 <P>✅ Análise de métricas e KPIs</P>
 <P>✅ SEO técnico e performance</P>
+        
 <H2>SEGURANÇA DA INFORMAÇÃO</H2>
 <H3>Proteção de dados e sistemas contra ameaças digitais.
 Implementação de políticas de segurança e conformidade com a LGPD.</H3>
@@ -91,6 +85,7 @@ Implementação de políticas de segurança e conformidade com a LGPD.</H3>
 <P>✅ Implementação de LGPD</P>
 <P>✅ Proteção de dados sensíveis</P>
 <P>✅ Políticas de backup e recuperação</P>
+        
 <H2>CONSULTORIA EM TI</H2>
 <H3>Avaliação completa da infraestrutura tecnológica da sua empresa
 e recomendações para otimização de processos e redução de custos.</H3>
@@ -98,6 +93,7 @@ e recomendações para otimização de processos e redução de custos.</H3>
 <P>✅ Planejamento de transformação digital</P>
 <P>✅ Recomendação de ferramentas e tecnologias</P>
 <P>✅ Treinamento de equipes</P>
+        
 <H2>AUTOMAÇÃO DE PROCESSOS</H2>
 <H3>Economize tempo e reduza erros com automação de tarefas
 repetitivas. Scripts personalizados para otimizar o fluxo de trabalho.</H3>
@@ -113,7 +109,7 @@ repetitivas. Scripts personalizados para otimizar o fluxo de trabalho.</H3>
 
     </section>
 
-    <!-- SEÇÃO HABILIDADES -->
+    
     <section class="habilidades" id="habilidades">
         <h2>Minhas Habilidades</h2>
         <p>Desenvolvimento Web.</p>
@@ -133,7 +129,7 @@ repetitivas. Scripts personalizados para otimizar o fluxo de trabalho.</H3>
         <p>Pensamento analítico e estratégico.</p>
     </section>
 
-    <!-- SEÇÃO EDUCAÇÃO -->
+  
     <section class="educacao" id="educacao">
         <h2>Educação</h2>
         <h3>Bacharelado em Sistemas da Informação (FAM)</h3>
@@ -152,7 +148,7 @@ Chatbots - (FIAP)</p>
 
     </section>
 
-    <!-- SEÇÃO EXPERIÊNCIA -->
+    
     <section class="experiencia" id="experiencia">
         <h2>Experiência</h2>
         <h3>Freelancers </h3> 
@@ -160,17 +156,17 @@ Chatbots - (FIAP)</p>
         <H3> <a href="https://github.com/sassukefenned?tab=projects"><i class="fa-brands fa-github"></i></a></H3>
     </section>
 
-    <!-- Script para fazer o menu funcionar -->
+    
     <script>
-        // Seleciona todos os links do menu
+        
         const navLinks = document.querySelectorAll('nav a');
 
         navLinks.forEach(link => {
             link.addEventListener('click', function(e) {
-                // Remove a classe 'active' de todos os links
+                
                 navLinks.forEach(l => l.classList.remove('active'));
                 
-                // Adiciona a classe 'active' apenas no link clicado
+                
                 this.classList.add('active');
             });
         });
